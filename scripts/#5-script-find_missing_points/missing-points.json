@@ -1,0 +1,93 @@
+[
+    {
+        "MeshName": "point_entry_2",
+        "X": 4.5021,
+        "Y": 1.0857,
+        "Z": 0.0138,
+        "Floor": 1,
+        "Type": "entry",
+        "CanBeStartOrEndPoint": true,
+        "Parent": "",
+        "Connections": []
+    },
+    {
+        "MeshName": "point_entry_4",
+        "X": -7.9387,
+        "Y": 2.0126,
+        "Z": 0.0138,
+        "Floor": 1,
+        "Type": "entry",
+        "CanBeStartOrEndPoint": true,
+        "Parent": "room_165",
+        "Connections": [
+            "point_f1_corridor_70",
+            "point_street_5"
+        ]
+    },
+    {
+        "MeshName": "point_f1_corridor_2",
+        "X": 6.2964,
+        "Y": 1.3539,
+        "Z": 0.0138,
+        "Floor": 1,
+        "Type": "corridor",
+        "Connections": []
+    },
+    {
+        "MeshName": "point_room_entry_154",
+        "X": 7.1864,
+        "Y": 1.0443,
+        "Z": 0.0138,
+        "Floor": null,
+        "Type": "room",
+        "Connections": [
+            "point_room_154",
+            "point_f1_corridor_58"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_157_d",
+        "X": 4.503,
+        "Y": 1.3538,
+        "Z": 0.0138,
+        "Floor": null,
+        "Type": "room",
+        "Connections": [
+            "point_room_157"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_165",
+        "X": -7.7805,
+        "Y": 2.0142,
+        "Z": 0.0138,
+        "Floor": null,
+        "Type": "room",
+        "Connections": [
+            "point_room_165"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_170_a",
+        "X": -5.948,
+        "Y": -1.0929,
+        "Z": 0.0138,
+        "Floor": null,
+        "Type": "room",
+        "Connections": [
+            "point_room_170"
+        ]
+    },
+    {
+        "MeshName": "point_stairs_entry_1_2_14_a",
+        "X": 0.1395,
+        "Y": 2.0185,
+        "Z": 0.0138,
+        "Floor": null,
+        "Type": "stairs",
+        "Connections": [
+            "point_f1_corridor_64",
+            "point_stairs_1_2_14"
+        ]
+    }
+]

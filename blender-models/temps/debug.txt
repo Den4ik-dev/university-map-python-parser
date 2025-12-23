@@ -1,0 +1,509 @@
+======================================================================
+ДИАГНОСТИКА КООРДИНАТ
+======================================================================
+
+======================================================================
+ОБЪЕКТЫ ПОЛОВ (floor_*, street)
+======================================================================
+
+floor_1:
+  Local Z:  0.011611
+  World Z:  0.054598
+  Parent:   floor_1_collection
+
+floor_1_collection:
+  Local Z:  0.000000
+  World Z:  0.000000
+  Parent:   None
+
+floor_2:
+  Local Z:  0.007518
+  World Z:  3.035589
+  Parent:   floor_2_collection
+
+floor_2_collection:
+  Local Z:  3.000000
+  World Z:  3.000000
+  Parent:   None
+
+floor_3:
+  Local Z:  10.006276
+  World Z:  6.029900
+  Parent:   floor_f3_collection
+
+floor_4:
+  Local Z:  15.000971
+  World Z:  8.978973
+  Parent:   floor_f4_collection
+
+floor_5:
+  Local Z:  19.995670
+  World Z:  11.954071
+  Parent:   floor_f5_collection
+
+floor_6:
+  Local Z:  24.994139
+  World Z:  14.947449
+  Parent:   floor_f6_collection
+
+floor_f3_collection:
+  Local Z:  6.000000
+  World Z:  6.000000
+  Parent:   None
+
+floor_f4_collection:
+  Local Z:  9.000000
+  World Z:  9.000000
+  Parent:   None
+
+floor_f5_collection:
+  Local Z:  12.000000
+  World Z:  12.000000
+  Parent:   None
+
+floor_f6_collection:
+  Local Z:  15.000000
+  World Z:  15.000000
+  Parent:   None
+
+======================================================================
+ПРИМЕРЫ ТОЧЕК (первые 5 каждого этажа)
+======================================================================
+
+--- FLOOR_1 (140 точек всего) ---
+
+  point_f1_corridor_1:
+    Local Z:  -0.667278
+    World Z:  -4.555932
+    Parent:   point_f1_corridor_collection
+
+  point_f1_corridor_10:
+    Local Z:  -0.667278
+    World Z:  -4.555932
+    Parent:   point_f1_corridor_collection
+
+  point_f1_corridor_11:
+    Local Z:  -0.667278
+    World Z:  -4.555932
+    Parent:   point_f1_corridor_collection
+
+  point_f1_corridor_12:
+    Local Z:  -0.667278
+    World Z:  -4.555932
+    Parent:   point_f1_corridor_collection
+
+  point_f1_corridor_13:
+    Local Z:  -0.667278
+    World Z:  -4.555932
+    Parent:   point_f1_corridor_collection
+
+--- FLOOR_2 (209 точек всего) ---
+
+  point_f2_corridor_1:
+    Local Z:  2.583280
+    World Z:  1.138993
+    Parent:   point_f2_corridor_collection
+
+  point_f2_corridor_10:
+    Local Z:  -0.704210
+    World Z:  -1.777791
+    Parent:   point_f2_corridor_collection
+
+  point_f2_corridor_100:
+    Local Z:  -0.704283
+    World Z:  -1.778137
+    Parent:   point_f2_corridor_collection
+
+  point_f2_corridor_101:
+    Local Z:  -0.704283
+    World Z:  -1.778137
+    Parent:   point_f2_corridor_collection
+
+  point_f2_corridor_102:
+    Local Z:  -0.704283
+    World Z:  -1.778137
+    Parent:   point_f2_corridor_collection
+
+--- FLOOR_3 (188 точек всего) ---
+
+  point_f3_corridor_1:
+    Local Z:  -0.840308
+    World Z:  0.526360
+    Parent:   point_f3_corridor_collection
+
+  point_f3_corridor_10:
+    Local Z:  -0.840308
+    World Z:  0.526360
+    Parent:   point_f3_corridor_collection
+
+  point_f3_corridor_11:
+    Local Z:  -0.840308
+    World Z:  0.526360
+    Parent:   point_f3_corridor_collection
+
+  point_f3_corridor_12:
+    Local Z:  -0.840308
+    World Z:  0.526360
+    Parent:   point_f3_corridor_collection
+
+  point_f3_corridor_13:
+    Local Z:  -0.840308
+    World Z:  0.526360
+    Parent:   point_f3_corridor_collection
+
+--- FLOOR_4 (149 точек всего) ---
+
+  point_f4_corridor_1:
+    Local Z:  14.169666
+    World Z:  3.582443
+    Parent:   point_f4_corridor_collection
+
+  point_f4_corridor_10:
+    Local Z:  14.169666
+    World Z:  3.582443
+    Parent:   point_f4_corridor_collection
+
+  point_f4_corridor_11:
+    Local Z:  14.169666
+    World Z:  3.582443
+    Parent:   point_f4_corridor_collection
+
+  point_f4_corridor_12:
+    Local Z:  14.169666
+    World Z:  3.582443
+    Parent:   point_f4_corridor_collection
+
+  point_f4_corridor_13:
+    Local Z:  14.169666
+    World Z:  3.582443
+    Parent:   point_f4_corridor_collection
+
+--- FLOOR_5 (135 точек всего) ---
+
+  point_f5_corridor_1:
+    Local Z:  19.175188
+    World Z:  6.649742
+    Parent:   point_f5_corridor_collection
+
+  point_f5_corridor_10:
+    Local Z:  19.175188
+    World Z:  6.649742
+    Parent:   point_f5_corridor_collection
+
+  point_f5_corridor_11:
+    Local Z:  19.175188
+    World Z:  6.649742
+    Parent:   point_f5_corridor_collection
+
+  point_f5_corridor_12:
+    Local Z:  19.175188
+    World Z:  6.649742
+    Parent:   point_f5_corridor_collection
+
+  point_f5_corridor_13:
+    Local Z:  19.175188
+    World Z:  6.649742
+    Parent:   point_f5_corridor_collection
+
+--- FLOOR_6 (25 точек всего) ---
+
+  point_f6_corridor_1:
+    Local Z:  24.187273
+    World Z:  9.795670
+    Parent:   point_f6_corridor_collection
+
+  point_f6_corridor_10:
+    Local Z:  24.187273
+    World Z:  9.795670
+    Parent:   point_f6_corridor_collection
+
+  point_f6_corridor_11:
+    Local Z:  24.187273
+    World Z:  9.795670
+    Parent:   point_f6_corridor_collection
+
+  point_f6_corridor_12:
+    Local Z:  24.187273
+    World Z:  9.795670
+    Parent:   point_f6_corridor_collection
+
+  point_f6_corridor_13:
+    Local Z:  24.187273
+    World Z:  9.795670
+    Parent:   point_f6_corridor_collection
+
+--- OTHER (5 точек всего) ---
+
+  point_entry_1:
+    Local Z:  -0.667278
+    World Z:  -4.555932
+    Parent:   point_f1_corridor_collection
+
+  point_entry_157:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   room_157
+
+  point_entry_165:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   room_165
+
+  point_entry_170:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   room_170
+
+  point_entry_3:
+    Local Z:  -0.667278
+    World Z:  -4.555932
+    Parent:   point_f1_corridor_collection
+
+--- STAIRS_1 (13 точек всего) ---
+
+  point_stairs_1_2_1:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_1
+
+  point_stairs_1_2_10:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_10
+
+  point_stairs_1_2_11:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_11
+
+  point_stairs_1_2_12:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_12
+
+  point_stairs_1_2_13:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_13
+
+--- STAIRS_2 (14 точек всего) ---
+
+  point_stairs_2_3_1:
+    Local Z:  3.111611
+    World Z:  3.111611
+    Parent:   stairs_2_3_1
+
+  point_stairs_2_3_10:
+    Local Z:  3.111611
+    World Z:  3.111611
+    Parent:   stairs_2_3_10
+
+  point_stairs_2_3_11:
+    Local Z:  3.111611
+    World Z:  3.111611
+    Parent:   stairs_2_3_11
+
+  point_stairs_2_3_12:
+    Local Z:  3.111612
+    World Z:  3.111611
+    Parent:   stairs_2_3_12
+
+  point_stairs_2_3_13:
+    Local Z:  3.111612
+    World Z:  3.111611
+    Parent:   stairs_2_3_13
+
+--- STAIRS_3 (13 точек всего) ---
+
+  point_stairs_3_4_1:
+    Local Z:  6.111611
+    World Z:  6.111611
+    Parent:   stairs_3_4_1
+
+  point_stairs_3_4_10:
+    Local Z:  6.111611
+    World Z:  6.111611
+    Parent:   stairs_3_4_10
+
+  point_stairs_3_4_11:
+    Local Z:  6.111611
+    World Z:  6.111611
+    Parent:   stairs_3_4_11
+
+  point_stairs_3_4_12:
+    Local Z:  6.111611
+    World Z:  6.111611
+    Parent:   stairs_3_4_12
+
+  point_stairs_3_4_13:
+    Local Z:  6.111611
+    World Z:  6.111611
+    Parent:   stairs_3_4_13
+
+--- STAIRS_4 (9 точек всего) ---
+
+  point_stairs_4_5_1:
+    Local Z:  9.111611
+    World Z:  9.111611
+    Parent:   stairs_4_5_1
+
+  point_stairs_4_5_2:
+    Local Z:  9.111610
+    World Z:  9.111611
+    Parent:   stairs_4_5_2
+
+  point_stairs_4_5_3:
+    Local Z:  9.111611
+    World Z:  9.111611
+    Parent:   stairs_4_5_3
+
+  point_stairs_4_5_4:
+    Local Z:  9.111611
+    World Z:  9.111611
+    Parent:   stairs_4_5_4
+
+  point_stairs_4_5_5:
+    Local Z:  9.111611
+    World Z:  9.111611
+    Parent:   stairs_4_5_5
+
+--- STAIRS_5 (9 точек всего) ---
+
+  point_stairs_5_6_1:
+    Local Z:  12.111612
+    World Z:  12.111611
+    Parent:   stairs_5_6_1
+
+  point_stairs_5_6_2:
+    Local Z:  12.111611
+    World Z:  12.111611
+    Parent:   stairs_5_6_2
+
+  point_stairs_5_6_3:
+    Local Z:  12.111611
+    World Z:  12.111611
+    Parent:   stairs_5_6_3
+
+  point_stairs_5_6_4:
+    Local Z:  12.111611
+    World Z:  12.111611
+    Parent:   stairs_5_6_4
+
+  point_stairs_5_6_5:
+    Local Z:  12.111611
+    World Z:  12.111611
+    Parent:   stairs_5_6_5
+
+--- STAIRS_6 (4 точек всего) ---
+
+  point_stairs_6_7_1:
+    Local Z:  15.111612
+    World Z:  15.111611
+    Parent:   stairs_6_7_1
+
+  point_stairs_6_7_2:
+    Local Z:  15.111612
+    World Z:  15.111611
+    Parent:   stairs_6_7_2
+
+  point_stairs_6_7_3:
+    Local Z:  15.111612
+    World Z:  15.111611
+    Parent:   stairs_6_7_3
+
+  point_stairs_6_7_4:
+    Local Z:  15.111612
+    World Z:  15.111611
+    Parent:   stairs_6_7_4
+
+--- STAIRS_E (60 точек всего) ---
+
+  point_stairs_entry_1_2_1:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_1
+
+  point_stairs_entry_1_2_10:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_10
+
+  point_stairs_entry_1_2_11:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_11
+
+  point_stairs_entry_1_2_12:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_12
+
+  point_stairs_entry_1_2_13:
+    Local Z:  0.111611
+    World Z:  0.111611
+    Parent:   stairs_1_2_13
+
+--- STREET (25 точек всего) ---
+
+  point_street_1:
+    Local Z:  1.858233
+    World Z:  7.319687
+    Parent:   point_f1_corridor_collection
+
+  point_street_1.001:
+    Local Z:  1.858233
+    World Z:  7.319687
+    Parent:   point_f1_corridor_collection
+
+  point_street_1.002:
+    Local Z:  1.858233
+    World Z:  7.319687
+    Parent:   point_f1_corridor_collection
+
+  point_street_1.003:
+    Local Z:  1.858233
+    World Z:  7.319687
+    Parent:   point_f1_corridor_collection
+
+  point_street_1.004:
+    Local Z:  1.858233
+    World Z:  7.319687
+    Parent:   point_f1_corridor_collection
+
+--- UNKNOWN (523 точек всего) ---
+
+  point_room_1:
+    Local Z:  0.111610
+    World Z:  0.111611
+    Parent:   room_600
+
+  point_room_10:
+    Local Z:  0.111610
+    World Z:  0.111611
+    Parent:   room_608
+
+  point_room_11:
+    Local Z:  0.111610
+    World Z:  0.111611
+    Parent:   room_610
+
+  point_room_12:
+    Local Z:  0.111610
+    World Z:  0.111611
+    Parent:   room_612
+
+  point_room_13:
+    Local Z:  0.111610
+    World Z:  0.111611
+    Parent:   room_611
+
+======================================================================
+СВОДКА
+======================================================================
+Всего точек: 1521
+Этажей/категорий: 16
+Категории: floor_1, floor_2, floor_3, floor_4, floor_5, floor_6, other, stairs_1, stairs_2, stairs_3, stairs_4, stairs_5, stairs_6, stairs_e, street, unknown
+
+======================================================================
+ГОТОВО!
+======================================================================

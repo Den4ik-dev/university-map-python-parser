@@ -1,0 +1,81 @@
+ТЕСТ ОПРЕДЕЛЕНИЯ ЭТАЖА
+======================================================================
+
+FLOOR 1: 334 точек
+  - point_entry_1
+  - point_entry_157
+  - point_entry_165
+
+FLOOR 2: 337 точек
+  - point_f2_corridor_1
+  - point_f2_corridor_10
+  - point_f2_corridor_100
+
+FLOOR 3: 313 точек
+  - point_f3_corridor_1
+  - point_f3_corridor_10
+  - point_f3_corridor_11
+
+FLOOR 4: 248 точек
+  - point_f4_corridor_1
+  - point_f4_corridor_10
+  - point_f4_corridor_11
+
+FLOOR 5: 231 точек
+  - point_f5_corridor_1
+  - point_f5_corridor_10
+  - point_f5_corridor_11
+
+FLOOR 6: 33 точек
+  - point_f6_corridor_1
+  - point_f6_corridor_10
+  - point_f6_corridor_11
+
+FLOOR street: 25 точек
+  - point_street_1
+  - point_street_1.001
+  - point_street_1.002
+
+======================================================================
+
+КОРИДОРНЫЕ ТОЧКИ (первые 10):
+----------------------------------------
+point_f1_corridor_1
+  parts: ['point', 'f1', 'corridor', '1']
+  floor: 1
+
+point_f1_corridor_10
+  parts: ['point', 'f1', 'corridor', '10']
+  floor: 1
+
+point_f1_corridor_11
+  parts: ['point', 'f1', 'corridor', '11']
+  floor: 1
+
+point_f1_corridor_12
+  parts: ['point', 'f1', 'corridor', '12']
+  floor: 1
+
+point_f1_corridor_13
+  parts: ['point', 'f1', 'corridor', '13']
+  floor: 1
+
+point_f1_corridor_14
+  parts: ['point', 'f1', 'corridor', '14']
+  floor: 1
+
+point_f1_corridor_15
+  parts: ['point', 'f1', 'corridor', '15']
+  floor: 1
+
+point_f1_corridor_16
+  parts: ['point', 'f1', 'corridor', '16']
+  floor: 1
+
+point_f1_corridor_17
+  parts: ['point', 'f1', 'corridor', '17']
+  floor: 1
+
+point_f1_corridor_18
+  parts: ['point', 'f1', 'corridor', '18']
+  floor: 1

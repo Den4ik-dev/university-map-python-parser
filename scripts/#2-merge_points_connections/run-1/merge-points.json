@@ -1,0 +1,1749 @@
+[
+    {
+        "MeshName": "point_room_144a",
+        "ConnectionsFromTemp": [
+            "point_room_entry_144"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_144",
+            "point_room_entry_144_b"
+        ]
+    },
+    {
+        "MeshName": "point_room_154",
+        "ConnectionsFromTemp": [
+            "point_room_entry_154_a"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_154"
+        ]
+    },
+    {
+        "MeshName": "point_room_156",
+        "ConnectionsFromTemp": [
+            "point_room_entry_156"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_156",
+            "point_room_entry_157_b",
+            "point_room_entry_157_a"
+        ]
+    },
+    {
+        "MeshName": "point_room_157",
+        "ConnectionsFromTemp": [
+            "point_entry_157",
+            "point_room_entry_157_a",
+            "point_room_entry_157_b",
+            "point_room_entry_157_c"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_157_a",
+            "point_room_entry_157_b",
+            "point_room_entry_157_c",
+            "point_room_entry_157_d"
+        ]
+    },
+    {
+        "MeshName": "point_room_165",
+        "ConnectionsFromTemp": [
+            "point_entry_165"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_165"
+        ]
+    },
+    {
+        "MeshName": "point_room_167",
+        "ConnectionsFromTemp": [
+            "point_room_entry_167"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_167",
+            "point_room_entry_170_c"
+        ]
+    },
+    {
+        "MeshName": "point_room_170",
+        "ConnectionsFromTemp": [
+            "point_entry_170",
+            "point_room_entry_170_b",
+            "point_room_entry_170_c"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_170_a",
+            "point_room_entry_170_b",
+            "point_room_entry_170_c"
+        ]
+    },
+    {
+        "MeshName": "point_room_202",
+        "ConnectionsFromTemp": [
+            "point_room_entry_202"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_202",
+            "point_room_entry_200"
+        ]
+    },
+    {
+        "MeshName": "point_room_262",
+        "ConnectionsFromTemp": [
+            "point_room_entry_262"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_262",
+            "point_room_entry_264"
+        ]
+    },
+    {
+        "MeshName": "point_room_281",
+        "ConnectionsFromTemp": [
+            "point_room_entry_281"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_281",
+            "point_room_entry_279"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_0",
+        "ConnectionsFromTemp": [
+            "point_room_library"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_library",
+            "point_f1_corridor_65"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_100",
+        "ConnectionsFromTemp": [
+            "point_room_100"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_100",
+            "point_room_102"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_102",
+        "ConnectionsFromTemp": [
+            "point_room_102"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_102",
+            "point_f1_corridor_5"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_103",
+        "ConnectionsFromTemp": [
+            "point_room_103"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_103",
+            "point_f1_corridor_5"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_104",
+        "ConnectionsFromTemp": [
+            "point_room_104"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_104",
+            "point_f1_corridor_6"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_105",
+        "ConnectionsFromTemp": [
+            "point_room_105"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_105",
+            "point_f1_corridor_7"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_106",
+        "ConnectionsFromTemp": [
+            "point_room_106"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_106",
+            "point_f1_corridor_12"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_107",
+        "ConnectionsFromTemp": [
+            "point_room_107"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_107",
+            "point_f1_corridor_8"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_108",
+        "ConnectionsFromTemp": [
+            "point_room_108"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_108",
+            "point_f1_corridor_14"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_109",
+        "ConnectionsFromTemp": [
+            "point_room_109"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_109",
+            "point_f1_corridor_13"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_110",
+        "ConnectionsFromTemp": [
+            "point_room_110"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_110",
+            "point_f1_corridor_16"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_111",
+        "ConnectionsFromTemp": [
+            "point_room_111"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_111",
+            "point_f1_corridor_15"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_112",
+        "ConnectionsFromTemp": [
+            "point_room_112"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_112",
+            "point_f1_corridor_17"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_113",
+        "ConnectionsFromTemp": [
+            "point_room_113"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_113",
+            "point_f1_corridor_17"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_114",
+        "ConnectionsFromTemp": [
+            "point_room_114"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_114",
+            "point_f1_corridor_23"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_115",
+        "ConnectionsFromTemp": [
+            "point_room_115"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_115",
+            "point_f1_corridor_21"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_116",
+        "ConnectionsFromTemp": [
+            "point_room_116"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_116",
+            "point_f1_corridor_24"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_117",
+        "ConnectionsFromTemp": [
+            "point_room_117"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_117",
+            "point_f1_corridor_22"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_118",
+        "ConnectionsFromTemp": [
+            "point_room_118"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_118",
+            "point_f1_corridor_25"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_119",
+        "ConnectionsFromTemp": [
+            "point_room_119"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_119",
+            "point_f1_corridor_25"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_120",
+        "ConnectionsFromTemp": [
+            "point_room_120"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_120",
+            "point_f1_corridor_27"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_121",
+        "ConnectionsFromTemp": [
+            "point_room_121"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_121",
+            "point_f1_corridor_26"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_122",
+        "ConnectionsFromTemp": [
+            "point_room_122"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_122",
+            "point_f1_corridor_28"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_123",
+        "ConnectionsFromTemp": [
+            "point_room_123"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_123",
+            "point_f1_corridor_28"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_124",
+        "ConnectionsFromTemp": [
+            "point_room_124"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_124",
+            "point_f1_corridor_29"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_125",
+        "ConnectionsFromTemp": [
+            "point_room_125"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_125",
+            "point_f1_corridor_29"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_126",
+        "ConnectionsFromTemp": [
+            "point_room_126"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_126",
+            "point_f1_corridor_30"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_127",
+        "ConnectionsFromTemp": [
+            "point_room_127"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_127",
+            "point_f1_corridor_31"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_128",
+        "ConnectionsFromTemp": [
+            "point_room_128"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_128",
+            "point_f1_corridor_32"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_129",
+        "ConnectionsFromTemp": [
+            "point_room_129"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_129",
+            "point_f1_corridor_35"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_130",
+        "ConnectionsFromTemp": [
+            "point_room_130"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_130",
+            "point_f1_corridor_33"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_131",
+        "ConnectionsFromTemp": [
+            "point_room_131"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_131",
+            "point_f1_corridor_36"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_132",
+        "ConnectionsFromTemp": [
+            "point_room_132"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_132",
+            "point_f1_corridor_34"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_133",
+        "ConnectionsFromTemp": [
+            "point_room_133"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_133",
+            "point_f1_corridor_37"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_134",
+        "ConnectionsFromTemp": [
+            "point_room_134"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_134",
+            "point_f1_corridor_37"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_138",
+        "ConnectionsFromTemp": [
+            "point_room_138"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_138",
+            "point_f1_corridor_40"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_139",
+        "ConnectionsFromTemp": [
+            "point_room_139"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_139",
+            "point_f1_corridor_41"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_140",
+        "ConnectionsFromTemp": [
+            "point_room_140"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_140",
+            "point_f1_corridor_43"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_141",
+        "ConnectionsFromTemp": [
+            "point_room_141"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_141",
+            "point_f1_corridor_44"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_142",
+        "ConnectionsFromTemp": [
+            "point_room_142"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_142",
+            "point_f1_corridor_42"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_143_a",
+        "ConnectionsFromTemp": [
+            "point_room_143"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_143",
+            "point_room_142"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_144",
+        "ConnectionsFromTemp": [
+            "point_room_144a"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_144a",
+            "point_f1_corridor_45"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_144_a",
+        "ConnectionsFromTemp": [
+            "point_room_144"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_144",
+            "point_f1_corridor_44"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_144_b",
+        "ConnectionsFromTemp": [
+            "point_room_144"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_144",
+            "point_room_144a"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_144_c",
+        "ConnectionsFromTemp": [
+            "point_room_144"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_144",
+            "point_f1_corridor_46"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_146_b",
+        "ConnectionsFromTemp": [
+            "point_room_146"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_146",
+            "point_f1_corridor_45"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_146_c",
+        "ConnectionsFromTemp": [
+            "point_room_146"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_146",
+            "point_f1_corridor_47"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_147",
+        "ConnectionsFromTemp": [
+            "point_room_147"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_147",
+            "point_f1_corridor_48"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_149",
+        "ConnectionsFromTemp": [
+            "point_room_149"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_149",
+            "point_f1_corridor_53"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_151",
+        "ConnectionsFromTemp": [
+            "point_room_151"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_151",
+            "point_f1_corridor_52"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_152",
+        "ConnectionsFromTemp": [
+            "point_room_152"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_152",
+            "point_f1_corridor_51"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_153",
+        "ConnectionsFromTemp": [
+            "point_room_153"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_153",
+            "point_f1_corridor_53"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_155_a",
+        "ConnectionsFromTemp": [
+            "point_room_155"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_155",
+            "point_f1_corridor_56"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_155_b",
+        "ConnectionsFromTemp": [
+            "point_room_155"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_155",
+            "point_f1_corridor_57"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_156",
+        "ConnectionsFromTemp": [
+            "point_room_156"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_156",
+            "point_f1_corridor_81"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_158",
+        "ConnectionsFromTemp": [
+            "point_room_158"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_158",
+            "point_f1_corridor_64"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_163_a",
+        "ConnectionsFromTemp": [
+            "point_room_163"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_163",
+            "point_room_library"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_163_b",
+        "ConnectionsFromTemp": [
+            "point_room_163"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_163",
+            "point_f1_corridor_68"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_166",
+        "ConnectionsFromTemp": [
+            "point_room_166"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_166",
+            "point_f1_corridor_68"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_167",
+        "ConnectionsFromTemp": [
+            "point_room_167"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_167",
+            "point_f1_corridor_70"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_2",
+        "ConnectionsFromTemp": [
+            "point_room_wardrobe_2"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_wardrobe_2",
+            "point_f1_corridor_21"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_200",
+        "ConnectionsFromTemp": [
+            "point_room_200"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_200",
+            "point_room_202"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_201",
+        "ConnectionsFromTemp": [
+            "point_room_201"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_201",
+            "point_f2_corridor_1"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_202",
+        "ConnectionsFromTemp": [
+            "point_room_202"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_202",
+            "point_f2_corridor_2"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_203",
+        "ConnectionsFromTemp": [
+            "point_room_203"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_203",
+            "point_f2_corridor_2"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_204",
+        "ConnectionsFromTemp": [
+            "point_room_204"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_204",
+            "point_f2_corridor_3"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_205",
+        "ConnectionsFromTemp": [
+            "point_room_205"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_205",
+            "point_f2_corridor_5"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_206",
+        "ConnectionsFromTemp": [
+            "point_room_206"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_206",
+            "point_f2_corridor_7"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_207",
+        "ConnectionsFromTemp": [
+            "point_room_207"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_207",
+            "point_f2_corridor_8"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_208",
+        "ConnectionsFromTemp": [
+            "point_room_208"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_208",
+            "point_f2_corridor_8"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_209",
+        "ConnectionsFromTemp": [
+            "point_room_209"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_209",
+            "point_f2_corridor_9"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_210",
+        "ConnectionsFromTemp": [
+            "point_room_210"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_210",
+            "point_f2_corridor_10"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_211",
+        "ConnectionsFromTemp": [
+            "point_room_211"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_211",
+            "point_f2_corridor_11"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_212",
+        "ConnectionsFromTemp": [
+            "point_room_212"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_212",
+            "point_f2_corridor_12"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_213",
+        "ConnectionsFromTemp": [
+            "point_room_213"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_213",
+            "point_f2_corridor_13"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_214",
+        "ConnectionsFromTemp": [
+            "point_room_214"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_214",
+            "point_f2_corridor_14"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_215",
+        "ConnectionsFromTemp": [
+            "point_room_215"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_215",
+            "point_f2_corridor_15"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_216",
+        "ConnectionsFromTemp": [
+            "point_room_216"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_216",
+            "point_f2_corridor_16"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_217",
+        "ConnectionsFromTemp": [
+            "point_room_217"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_217",
+            "point_f2_corridor_16"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_218",
+        "ConnectionsFromTemp": [
+            "point_room_218"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_218",
+            "point_f2_corridor_20"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_219",
+        "ConnectionsFromTemp": [
+            "point_room_219"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_219",
+            "point_f2_corridor_17"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_220",
+        "ConnectionsFromTemp": [
+            "point_room_220"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_220",
+            "point_f2_corridor_22"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_221",
+        "ConnectionsFromTemp": [
+            "point_room_221"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_221",
+            "point_f2_corridor_21"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_222",
+        "ConnectionsFromTemp": [
+            "point_room_222"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_222",
+            "point_f2_corridor_24"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_223",
+        "ConnectionsFromTemp": [
+            "point_room_223"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_223",
+            "point_f2_corridor_23"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_224",
+        "ConnectionsFromTemp": [
+            "point_room_224"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_224",
+            "point_f2_corridor_25"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_225",
+        "ConnectionsFromTemp": [
+            "point_room_225"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_225",
+            "point_f2_corridor_24"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_226",
+        "ConnectionsFromTemp": [
+            "point_room_226"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_226",
+            "point_f2_corridor_27"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_227",
+        "ConnectionsFromTemp": [
+            "point_room_227"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_227",
+            "point_f2_corridor_25"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_228",
+        "ConnectionsFromTemp": [
+            "point_room_228"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_228",
+            "point_f2_corridor_28"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_229",
+        "ConnectionsFromTemp": [
+            "point_room_229"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_229",
+            "point_f2_corridor_26"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_230",
+        "ConnectionsFromTemp": [
+            "point_room_230"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_230",
+            "point_f2_corridor_29"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_231",
+        "ConnectionsFromTemp": [
+            "point_room_231"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_231",
+            "point_f2_corridor_28"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_232",
+        "ConnectionsFromTemp": [
+            "point_room_232"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_232",
+            "point_f2_corridor_30"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_233",
+        "ConnectionsFromTemp": [
+            "point_room_233"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_233",
+            "point_f2_corridor_29"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_234",
+        "ConnectionsFromTemp": [
+            "point_room_234"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_234",
+            "point_f2_corridor_31"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_235",
+        "ConnectionsFromTemp": [
+            "point_room_235"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_235",
+            "point_f2_corridor_30"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_236",
+        "ConnectionsFromTemp": [
+            "point_room_236"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_236",
+            "point_f2_corridor_32"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_237",
+        "ConnectionsFromTemp": [
+            "point_room_237"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_237",
+            "point_f2_corridor_31"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_238",
+        "ConnectionsFromTemp": [
+            "point_room_238"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_238",
+            "point_f2_corridor_34"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_239",
+        "ConnectionsFromTemp": [
+            "point_room_239"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_239",
+            "point_f2_corridor_33"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_240",
+        "ConnectionsFromTemp": [
+            "point_room_240"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_240",
+            "point_f2_corridor_35"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_241",
+        "ConnectionsFromTemp": [
+            "point_room_241"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_241",
+            "point_f2_corridor_36"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_242",
+        "ConnectionsFromTemp": [
+            "point_room_242"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_242",
+            "point_f2_corridor_36"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_243",
+        "ConnectionsFromTemp": [
+            "point_room_243"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_243",
+            "point_f2_corridor_38"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_244",
+        "ConnectionsFromTemp": [
+            "point_room_244"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_244",
+            "point_f2_corridor_37"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_245",
+        "ConnectionsFromTemp": [
+            "point_room_245"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_245",
+            "point_f2_corridor_38"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_246",
+        "ConnectionsFromTemp": [
+            "point_room_246"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_246",
+            "point_f2_corridor_39"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_247",
+        "ConnectionsFromTemp": [
+            "point_room_247"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_247",
+            "point_f2_corridor_46"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_248",
+        "ConnectionsFromTemp": [
+            "point_room_248"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_248",
+            "point_f2_corridor_50"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_249",
+        "ConnectionsFromTemp": [
+            "point_room_249"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_249",
+            "point_f2_corridor_52"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_250",
+        "ConnectionsFromTemp": [
+            "point_room_250"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_250",
+            "point_f2_corridor_52"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_252",
+        "ConnectionsFromTemp": [
+            "point_room_252"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_252",
+            "point_f2_corridor_46"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_253",
+        "ConnectionsFromTemp": [
+            "point_room_253"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_253",
+            "point_f2_corridor_53"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_254",
+        "ConnectionsFromTemp": [
+            "point_room_254"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_254",
+            "point_f2_corridor_63"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_255",
+        "ConnectionsFromTemp": [
+            "point_room_255"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_255",
+            "point_f2_corridor_49"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_256",
+        "ConnectionsFromTemp": [
+            "point_room_256"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_256",
+            "point_f2_corridor_65"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_257",
+        "ConnectionsFromTemp": [
+            "point_room_257"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_257",
+            "point_f2_corridor_48"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_258",
+        "ConnectionsFromTemp": [
+            "point_room_258"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_258",
+            "point_f2_corridor_65"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_259",
+        "ConnectionsFromTemp": [
+            "point_room_259"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_259",
+            "point_f2_corridor_55"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_260",
+        "ConnectionsFromTemp": [
+            "point_room_260"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_260",
+            "point_f2_corridor_64"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_261",
+        "ConnectionsFromTemp": [
+            "point_room_261"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_261",
+            "point_f2_corridor_56"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_262",
+        "ConnectionsFromTemp": [
+            "point_room_262"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_262",
+            "point_f2_corridor_61"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_263",
+        "ConnectionsFromTemp": [
+            "point_room_263"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_263",
+            "point_f2_corridor_57"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_264",
+        "ConnectionsFromTemp": [
+            "point_room_264"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_264",
+            "point_room_262"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_265",
+        "ConnectionsFromTemp": [
+            "point_room_265"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_265",
+            "point_f2_corridor_58"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_266",
+        "ConnectionsFromTemp": [
+            "point_room_266"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_266",
+            "point_f2_corridor_68"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_267",
+        "ConnectionsFromTemp": [
+            "point_room_267"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_267",
+            "point_f2_corridor_60"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_268",
+        "ConnectionsFromTemp": [
+            "point_room_268"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_268",
+            "point_f2_corridor_70"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_269",
+        "ConnectionsFromTemp": [
+            "point_room_269"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_269",
+            "point_f2_corridor_66"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_270",
+        "ConnectionsFromTemp": [
+            "point_room_270"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_270",
+            "point_f2_corridor_72"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_271",
+        "ConnectionsFromTemp": [
+            "point_room_271"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_271",
+            "point_f2_corridor_74"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_272",
+        "ConnectionsFromTemp": [
+            "point_room_272"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_272",
+            "point_f2_corridor_79"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_273",
+        "ConnectionsFromTemp": [
+            "point_room_273"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_273",
+            "point_f2_corridor_75"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_275",
+        "ConnectionsFromTemp": [
+            "point_room_275"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_275",
+            "point_f2_corridor_76"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_276",
+        "ConnectionsFromTemp": [
+            "point_room_276"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_276",
+            "point_f2_corridor_77"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_277",
+        "ConnectionsFromTemp": [
+            "point_room_277"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_277",
+            "point_f2_corridor_78"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_278",
+        "ConnectionsFromTemp": [
+            "point_room_278"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_278",
+            "point_f2_corridor_85"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_279",
+        "ConnectionsFromTemp": [
+            "point_room_279"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_279",
+            "point_room_281"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_280",
+        "ConnectionsFromTemp": [
+            "point_room_280"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_280",
+            "point_f2_corridor_87"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_281",
+        "ConnectionsFromTemp": [
+            "point_room_281"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_281",
+            "point_f2_corridor_86"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_283",
+        "ConnectionsFromTemp": [
+            "point_room_283"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_283",
+            "point_f2_corridor_88"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_284_a",
+        "ConnectionsFromTemp": [
+            "point_room_284"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_284",
+            "point_f2_corridor_91"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_284_b",
+        "ConnectionsFromTemp": [
+            "point_room_284"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_284",
+            "point_f2_corridor_97"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_285",
+        "ConnectionsFromTemp": [
+            "point_room_285"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_285",
+            "point_f2_corridor_89"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_286",
+        "ConnectionsFromTemp": [
+            "point_room_286"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_286",
+            "point_f2_corridor_95"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_287",
+        "ConnectionsFromTemp": [
+            "point_room_287"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_287",
+            "point_f2_corridor_94"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_288",
+        "ConnectionsFromTemp": [
+            "point_room_288"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_288",
+            "point_f2_corridor_96"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_289",
+        "ConnectionsFromTemp": [
+            "point_room_289"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_289",
+            "point_f2_corridor_95"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_290",
+        "ConnectionsFromTemp": [
+            "point_room_290"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_290",
+            "point_f2_corridor_103"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_291",
+        "ConnectionsFromTemp": [
+            "point_room_291"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_291",
+            "point_f2_corridor_96"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_292",
+        "ConnectionsFromTemp": [
+            "point_room_292"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_292",
+            "point_f2_corridor_104"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_293_a",
+        "ConnectionsFromTemp": [
+            "point_room_293"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_293",
+            "point_f2_corridor_96"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_293_b",
+        "ConnectionsFromTemp": [
+            "point_room_293"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_293",
+            "point_f2_corridor_98"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_294",
+        "ConnectionsFromTemp": [
+            "point_room_294"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_294",
+            "point_f2_corridor_106"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_294a",
+        "ConnectionsFromTemp": [
+            "point_room_294a"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_294a",
+            "point_f2_corridor_107"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_295",
+        "ConnectionsFromTemp": [
+            "point_room_295"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_295",
+            "point_f2_corridor_98"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_296",
+        "ConnectionsFromTemp": [
+            "point_room_296"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_296",
+            "point_f2_corridor_98"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_297",
+        "ConnectionsFromTemp": [
+            "point_room_297"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_297",
+            "point_f2_corridor_99"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_298",
+        "ConnectionsFromTemp": [
+            "point_room_298"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_298",
+            "point_f2_corridor_102"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_299",
+        "ConnectionsFromTemp": [
+            "point_room_299"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_299",
+            "point_f2_corridor_105"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_3",
+        "ConnectionsFromTemp": [
+            "point_room_wardrobe_3"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_wardrobe_3",
+            "point_f1_corridor_19"
+        ]
+    },
+    {
+        "MeshName": "point_room_entry_4",
+        "ConnectionsFromTemp": [
+            "point_room_wardrobe_4"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_wardrobe_4",
+            "point_f1_corridor_18"
+        ]
+    },
+    {
+        "MeshName": "point_room_library",
+        "ConnectionsFromTemp": [
+            "point_room_entry_0"
+        ],
+        "ConnectionsFromPoints": [
+            "point_room_entry_0",
+            "point_room_entry_163_a"
+        ]
+    }
+]

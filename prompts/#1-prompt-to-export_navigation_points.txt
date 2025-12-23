@@ -1,0 +1,143 @@
+Пример точки
+
+{
+    "MeshName": "point_f1_corridor_13",
+    "X": -10.8384,
+    "Y": -4.9674,
+    "Z": 0.0138,
+    "Floor": 1,
+    "Type": "corridor",
+    "CanBeStartOrEndPoint": true,
+    "Parent": "floor_1",
+    "Connections": [
+        "point_room_entry_109", 
+        "point_f1_corridor_12", 
+        "point_f1_corridor_14"
+    ]
+},
+
+Структура названий мешов:
+
+floor_1_collection           # основная коллекция этажа
+├─ floor_1                   # пол
+├─ point_f1_corridor_collection  # точки коридора
+│
+├─ rooms_f1_collection       # коллекция комнат
+│  ├─ room_170               # комната 170
+│  │  ├─ point_room_170      # центр комнаты
+│  │  ├─ point_room_entry_170_a  # вход А
+│  │  ├─ point_room_entry_170_b  # вход B
+│  │  ├─ point_room_entry_170_c  # вход C
+│  │  └─ wall_room_170       # стены
+│  │
+│  ├─ room_library           # библиотека
+│  │  ├─ point_room_entry_0  # вход
+│  │  ├─ point_room_library  # центр
+│  │  └─ wall_library        # стены
+│  │
+│  └─ room_wardrobe_1        # гардероб 1
+│     ├─ point_room_entry_1  # вход
+│     ├─ point_room_wardrobe_1  # центр
+│     └─ wall_room_wardrobe_1   # стены
+│
+├─ point_f1_corridor_collection  # точки коридора (доп)
+│  ├─ point_entry_1          # вход
+│  ├─ point_f1_corridor_1    # середина коридора
+│  └─ point_street_1         # выход на улицу
+│
+└─ stairs_1_2_collection     # лестница 1-2 этаж
+   └─ stairs_1_2_1
+      ├─ point_stairs_1_2_1       # центр лестницы
+      └─ point_stairs_entry_1_2_1 # вход на лестницу
+
+Напиши скрипт для blender-модельки, который перебирает все точки в модели и создаёт файл temp-data.json с массивом этих точек.
+Как заполнять точку?
+"MeshName": название мэша
+"X": координата по x
+"Y": координата по y
+"Z": координата по z
+"Floor": 
+тут нужно поработать:
+все точки входящие в одного родителя имеют один этаж.
+если точка коридорная, то смотришь на цифру после f (point_f1_corridor_11 => Floor = 1)
+если точка типа room (это может быть как point_room_170, так и point_room_entry_170_a), то смотришь на первую цифру номера кабинета, те номер кабинет можно взять после point_room_ или после point_room_entry_
+если это library (я не знаю какой это этаж, поэтому пиши, что это 1 этаж)
+если это wardrobe, то это 1 этаж
+точки с названием point_room_entry_1, те на конце цифра - это wardrobe => тоже 1 этаж
+точки типа point_entry_1 - это входы в здание => 1 этаж
+точки типа point_street_1 - 1 этаж
+точка типа "stairs" смотри на start_floor => floor = start_floor (ниже ты увидишь, что start_floor - это первая цифра в названии)
+
+"Type": 
+тут нужно определять один из типов ("corridor", "stairs", "street", "entry", "room", "wardrobe", "library", (также есть тип "entry_between_rooms", но он определяется с помощью connections, которые не возможно заполнить алгоритмом))
+если в названии есть "corridor" => тип "corridor"
+если в названии есть "stairs" => тип "stairs"
+eсли в названии есть "street" => тип "street"
+если в названии есть "entry" => тип "entry"
+
+если в названии есть "room_entry" => тип "room_entry"
+если в названии есть "room" без "entry" => тип "room"
+
+
+
+если в названии есть "wardrobe_entry" => тип "wardrobe_entry"
+если в названии есть "wardrobe" без "entry" => тип "wardrobe"
+
+если в названии есть "library_entry" => тип "library_entry"
+если в названии есть "library" без "entry" => тип "library"
+
+
+point_room_wardrobe_entry_4
+point_room_wardrobe_4
+│  ├─ room_170               # комната 170
+│  │  ├─ point_room_170      # центр комнаты
+│  │  ├─ point_room_entry_170_a  # вход А
+│  │  ├─ point_room_entry_170_b  # вход B
+│  │  ├─ point_room_entry_170_c  # вход C
+│  │  └─ wall_room_170       # стены
+
+если в названии есть "room" => тип "room", НО, если в объектах room_wardrobe_1 есть эта точка => это тип wardrobe, также если эта точка есть в объекте типа room_library => это тип "library"
+
+"CanBeStartOrEndPoint": 
+как заполнять CanBeStartOrEndPoint: 
+если точка типа point_room_(number_of_room), тогда false
+если точка типа point_room_library, тогда false
+если точка типа point_room_wardrobe_(number_of_wardrobe), тогда false
+если точка типа point_stairs_(number_of_start_floor)_(number_of_end_floor)_(number_of_stairs), тогда false
+иначе true 
+
+"Parent": 
+как находить родителя?
+смотреть название мэша того объекта, в котором находиться эта точка. 
+но если это точка типа "street" => parent = "street"
+и если это точка типа "entry" => parent = "floor_1", но если он принадлежит кабинету => parent будет равен названию мэша кабинета (например, room_170)
+и если это точка типа "corridor" => parent = "floor_1"
+
+"Connections": 
+как прописывать connections:
+если это центр комнаты (например, point_room_170) тогда смотришь в родительском объекте какие есть выходы из комнаты (например, point_room_entry_170_a и тд) закидываешь их в connections
+c point_room_library тоже самое.
+c wardrobe тоже самое. 
+если entry назодиться в комнате соедини точку entry с центральной точкой комнаты.
+
+такие точки ты можешь спокойно обрабатывать для нахождения connections, также добавляй обратные connections, те если в точке1 есть в connections точка2, тогда и в точка2 в connections дожна быть точка1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

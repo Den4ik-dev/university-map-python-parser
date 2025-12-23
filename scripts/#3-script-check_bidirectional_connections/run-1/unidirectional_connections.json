@@ -1,0 +1,678 @@
+[
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_106",
+        "SecondPointMeshName": "point_f1_corridor_12"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_109",
+        "SecondPointMeshName": "point_f1_corridor_13"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_108",
+        "SecondPointMeshName": "point_f1_corridor_14"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_111",
+        "SecondPointMeshName": "point_f1_corridor_15"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_110",
+        "SecondPointMeshName": "point_f1_corridor_16"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_113",
+        "SecondPointMeshName": "point_f1_corridor_17"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_112",
+        "SecondPointMeshName": "point_f1_corridor_17"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_4",
+        "SecondPointMeshName": "point_f1_corridor_18"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_stairs_1_2_6",
+        "SecondPointMeshName": "point_f1_corridor_19"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_3",
+        "SecondPointMeshName": "point_f1_corridor_19"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_1",
+        "SecondPointMeshName": "point_f1_corridor_20"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_115",
+        "SecondPointMeshName": "point_f1_corridor_21"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_2",
+        "SecondPointMeshName": "point_f1_corridor_21"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_117",
+        "SecondPointMeshName": "point_f1_corridor_22"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_114",
+        "SecondPointMeshName": "point_f1_corridor_23"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_116",
+        "SecondPointMeshName": "point_f1_corridor_24"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_119",
+        "SecondPointMeshName": "point_f1_corridor_25"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_118",
+        "SecondPointMeshName": "point_f1_corridor_25"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_121",
+        "SecondPointMeshName": "point_f1_corridor_26"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_120",
+        "SecondPointMeshName": "point_f1_corridor_27"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_123",
+        "SecondPointMeshName": "point_f1_corridor_28"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_122",
+        "SecondPointMeshName": "point_f1_corridor_28"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_125",
+        "SecondPointMeshName": "point_f1_corridor_29"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_124",
+        "SecondPointMeshName": "point_f1_corridor_29"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_126",
+        "SecondPointMeshName": "point_f1_corridor_30"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_127",
+        "SecondPointMeshName": "point_f1_corridor_31"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_128",
+        "SecondPointMeshName": "point_f1_corridor_32"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_130",
+        "SecondPointMeshName": "point_f1_corridor_33"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_132",
+        "SecondPointMeshName": "point_f1_corridor_34"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_129",
+        "SecondPointMeshName": "point_f1_corridor_35"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_131",
+        "SecondPointMeshName": "point_f1_corridor_36"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_134",
+        "SecondPointMeshName": "point_f1_corridor_37"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_133",
+        "SecondPointMeshName": "point_f1_corridor_37"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_139",
+        "SecondPointMeshName": "point_f1_corridor_41"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_f1_corridor_40",
+        "SecondPointMeshName": "point_f1_corridor_41"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_142",
+        "SecondPointMeshName": "point_f1_corridor_42"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_140",
+        "SecondPointMeshName": "point_f1_corridor_43"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_144_a",
+        "SecondPointMeshName": "point_f1_corridor_44"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_141",
+        "SecondPointMeshName": "point_f1_corridor_44"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_144",
+        "SecondPointMeshName": "point_f1_corridor_45"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_146_b",
+        "SecondPointMeshName": "point_f1_corridor_45"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_144_c",
+        "SecondPointMeshName": "point_f1_corridor_46"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_146_c",
+        "SecondPointMeshName": "point_f1_corridor_47"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_147",
+        "SecondPointMeshName": "point_f1_corridor_48"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_103",
+        "SecondPointMeshName": "point_f1_corridor_5"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_102",
+        "SecondPointMeshName": "point_f1_corridor_5"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_f1_corridor_1",
+        "SecondPointMeshName": "point_f1_corridor_5"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_152",
+        "SecondPointMeshName": "point_f1_corridor_51"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_151",
+        "SecondPointMeshName": "point_f1_corridor_52"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_153",
+        "SecondPointMeshName": "point_f1_corridor_53"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_149",
+        "SecondPointMeshName": "point_f1_corridor_53"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_155_a",
+        "SecondPointMeshName": "point_f1_corridor_56"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_155_b",
+        "SecondPointMeshName": "point_f1_corridor_57"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_104",
+        "SecondPointMeshName": "point_f1_corridor_6"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_158",
+        "SecondPointMeshName": "point_f1_corridor_64"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_0",
+        "SecondPointMeshName": "point_f1_corridor_65"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_163_b",
+        "SecondPointMeshName": "point_f1_corridor_68"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_166",
+        "SecondPointMeshName": "point_f1_corridor_68"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_f1_corridor_67",
+        "SecondPointMeshName": "point_f1_corridor_68"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_105",
+        "SecondPointMeshName": "point_f1_corridor_7"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_170_b",
+        "SecondPointMeshName": "point_f1_corridor_75"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_stairs_entry_1_2_4",
+        "SecondPointMeshName": "point_f1_corridor_77"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_107",
+        "SecondPointMeshName": "point_f1_corridor_8"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_156",
+        "SecondPointMeshName": "point_f1_corridor_81"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_201",
+        "SecondPointMeshName": "point_f2_corridor_1"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_210",
+        "SecondPointMeshName": "point_f2_corridor_10"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_298",
+        "SecondPointMeshName": "point_f2_corridor_102"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_290",
+        "SecondPointMeshName": "point_f2_corridor_103"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_292",
+        "SecondPointMeshName": "point_f2_corridor_104"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_299",
+        "SecondPointMeshName": "point_f2_corridor_105"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_294",
+        "SecondPointMeshName": "point_f2_corridor_106"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_294a",
+        "SecondPointMeshName": "point_f2_corridor_107"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_211",
+        "SecondPointMeshName": "point_f2_corridor_11"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_212",
+        "SecondPointMeshName": "point_f2_corridor_12"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_213",
+        "SecondPointMeshName": "point_f2_corridor_13"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_214",
+        "SecondPointMeshName": "point_f2_corridor_14"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_215",
+        "SecondPointMeshName": "point_f2_corridor_15"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_217",
+        "SecondPointMeshName": "point_f2_corridor_16"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_216",
+        "SecondPointMeshName": "point_f2_corridor_16"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_219",
+        "SecondPointMeshName": "point_f2_corridor_17"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_202",
+        "SecondPointMeshName": "point_f2_corridor_2"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_203",
+        "SecondPointMeshName": "point_f2_corridor_2"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_218",
+        "SecondPointMeshName": "point_f2_corridor_20"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_221",
+        "SecondPointMeshName": "point_f2_corridor_21"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_220",
+        "SecondPointMeshName": "point_f2_corridor_22"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_223",
+        "SecondPointMeshName": "point_f2_corridor_23"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_222",
+        "SecondPointMeshName": "point_f2_corridor_24"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_225",
+        "SecondPointMeshName": "point_f2_corridor_24"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_224",
+        "SecondPointMeshName": "point_f2_corridor_25"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_227",
+        "SecondPointMeshName": "point_f2_corridor_25"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_229",
+        "SecondPointMeshName": "point_f2_corridor_26"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_226",
+        "SecondPointMeshName": "point_f2_corridor_27"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_228",
+        "SecondPointMeshName": "point_f2_corridor_28"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_231",
+        "SecondPointMeshName": "point_f2_corridor_28"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_230",
+        "SecondPointMeshName": "point_f2_corridor_29"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_233",
+        "SecondPointMeshName": "point_f2_corridor_29"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_204",
+        "SecondPointMeshName": "point_f2_corridor_3"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_232",
+        "SecondPointMeshName": "point_f2_corridor_30"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_235",
+        "SecondPointMeshName": "point_f2_corridor_30"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_234",
+        "SecondPointMeshName": "point_f2_corridor_31"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_237",
+        "SecondPointMeshName": "point_f2_corridor_31"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_236",
+        "SecondPointMeshName": "point_f2_corridor_32"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_239",
+        "SecondPointMeshName": "point_f2_corridor_33"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_238",
+        "SecondPointMeshName": "point_f2_corridor_34"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_240",
+        "SecondPointMeshName": "point_f2_corridor_35"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_242",
+        "SecondPointMeshName": "point_f2_corridor_36"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_241",
+        "SecondPointMeshName": "point_f2_corridor_36"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_244",
+        "SecondPointMeshName": "point_f2_corridor_37"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_245",
+        "SecondPointMeshName": "point_f2_corridor_38"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_243",
+        "SecondPointMeshName": "point_f2_corridor_38"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_246",
+        "SecondPointMeshName": "point_f2_corridor_39"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_252",
+        "SecondPointMeshName": "point_f2_corridor_46"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_247",
+        "SecondPointMeshName": "point_f2_corridor_46"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_257",
+        "SecondPointMeshName": "point_f2_corridor_48"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_255",
+        "SecondPointMeshName": "point_f2_corridor_49"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_205",
+        "SecondPointMeshName": "point_f2_corridor_5"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_248",
+        "SecondPointMeshName": "point_f2_corridor_50"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_249",
+        "SecondPointMeshName": "point_f2_corridor_52"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_250",
+        "SecondPointMeshName": "point_f2_corridor_52"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_253",
+        "SecondPointMeshName": "point_f2_corridor_53"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_259",
+        "SecondPointMeshName": "point_f2_corridor_55"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_261",
+        "SecondPointMeshName": "point_f2_corridor_56"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_263",
+        "SecondPointMeshName": "point_f2_corridor_57"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_265",
+        "SecondPointMeshName": "point_f2_corridor_58"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_267",
+        "SecondPointMeshName": "point_f2_corridor_60"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_262",
+        "SecondPointMeshName": "point_f2_corridor_61"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_254",
+        "SecondPointMeshName": "point_f2_corridor_63"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_260",
+        "SecondPointMeshName": "point_f2_corridor_64"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_258",
+        "SecondPointMeshName": "point_f2_corridor_65"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_256",
+        "SecondPointMeshName": "point_f2_corridor_65"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_269",
+        "SecondPointMeshName": "point_f2_corridor_66"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_266",
+        "SecondPointMeshName": "point_f2_corridor_68"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_206",
+        "SecondPointMeshName": "point_f2_corridor_7"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_268",
+        "SecondPointMeshName": "point_f2_corridor_70"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_270",
+        "SecondPointMeshName": "point_f2_corridor_72"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_271",
+        "SecondPointMeshName": "point_f2_corridor_74"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_273",
+        "SecondPointMeshName": "point_f2_corridor_75"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_275",
+        "SecondPointMeshName": "point_f2_corridor_76"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_276",
+        "SecondPointMeshName": "point_f2_corridor_77"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_277",
+        "SecondPointMeshName": "point_f2_corridor_78"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_272",
+        "SecondPointMeshName": "point_f2_corridor_79"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_208",
+        "SecondPointMeshName": "point_f2_corridor_8"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_207",
+        "SecondPointMeshName": "point_f2_corridor_8"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_278",
+        "SecondPointMeshName": "point_f2_corridor_85"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_281",
+        "SecondPointMeshName": "point_f2_corridor_86"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_280",
+        "SecondPointMeshName": "point_f2_corridor_87"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_283",
+        "SecondPointMeshName": "point_f2_corridor_88"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_285",
+        "SecondPointMeshName": "point_f2_corridor_89"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_209",
+        "SecondPointMeshName": "point_f2_corridor_9"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_284_a",
+        "SecondPointMeshName": "point_f2_corridor_91"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_287",
+        "SecondPointMeshName": "point_f2_corridor_94"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_286",
+        "SecondPointMeshName": "point_f2_corridor_95"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_289",
+        "SecondPointMeshName": "point_f2_corridor_95"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_288",
+        "SecondPointMeshName": "point_f2_corridor_96"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_291",
+        "SecondPointMeshName": "point_f2_corridor_96"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_293_a",
+        "SecondPointMeshName": "point_f2_corridor_96"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_284_b",
+        "SecondPointMeshName": "point_f2_corridor_97"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_296",
+        "SecondPointMeshName": "point_f2_corridor_98"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_293_b",
+        "SecondPointMeshName": "point_f2_corridor_98"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_295",
+        "SecondPointMeshName": "point_f2_corridor_98"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_297",
+        "SecondPointMeshName": "point_f2_corridor_99"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_stairs_entry_1_2_7",
+        "SecondPointMeshName": "point_stairs_1_2_7"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_stairs_entry_1_2_9",
+        "SecondPointMeshName": "point_stairs_1_2_9"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_stairs_1_2_11",
+        "SecondPointMeshName": "point_stairs_2_3_10"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_274_b",
+        "SecondPointMeshName": "point_stairs_2_3_10"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_room_entry_274_a",
+        "SecondPointMeshName": "point_stairs_2_3_9"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_stairs_1_2_10",
+        "SecondPointMeshName": "point_stairs_entry_1_2_10"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_f1_corridor_20",
+        "SecondPointMeshName": "point_stairs_entry_1_2_5"
+    },
+    {
+        "FirstPointMeshNameWithoutSecondPoint": "point_f1_corridor_19",
+        "SecondPointMeshName": "point_stairs_entry_1_2_6"
+    }
+]

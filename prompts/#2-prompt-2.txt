@@ -1,0 +1,14 @@
+У меня есть два файла
+temp-data.json (с точками, которые были обработаны из модельки)
+points.json (находиться массив части точек, в которых я проставил connections)
+
+Нужно создать новый файл temp-data-2.json и merge-points.json на основе этих двух
+
+Что нужно сделать:
+Находить точки из points.json и сопоставлять их по MeshName с точками в temp-data.json. После дополняем connections для элементов из файла temp-data.json. 
+Те если есть точка в temp-data.json и она также есть в points.json, мы делаем так:
+1) если точка из temp-data.json c пустым массивом connections, тогда заполняем и кидаем в temp-data-2.json
+2) если точка из temp-data.json не пустая и значения совпадают со значения connections из points.json полностью, тогда кидаем в temp-data-2.json
+3) если точка из temp-data.json не пустая и значения частично совпадают, те разница меджу connections из temp-data.json и connections из points.json, тогда добавляем эту точку в temp-data-2.json, а также в merge.json с дополнением: добавляются два поля ConnectionsFromTemp и ConnectionsFromPoints, для просмотра массивов connections из temp-data.json и points.json соответсвенно.
+
+Сделай скрипт с помощью python.

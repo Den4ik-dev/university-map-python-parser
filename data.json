@@ -1,0 +1,173 @@
+{
+    "points": [
+        {
+            "id": "coridor_f2_1_point_001",
+            "floor": 2,
+            "x": 16.147,
+            "y": -31.901,
+            "z": -1.032,
+            "connections": [
+                { "to": "room_point_201", "cost": 1.0 },
+                { "to": "room_point_206", "cost": 1.0 },
+                { "to": "coridor_f2_1_point_002", "cost": 1.0 }
+            ],
+            "parent": "floor_2_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f2_1_point_002",
+            "floor": 2,
+            "x": 5.94,
+            "y": -31.901,
+            "z": -1.032,
+            "connections": [
+                { "to": "room_point_202", "cost": 1.0 },
+                { "to": "coridor_f2_1_point_001", "cost": 1.0 },
+                { "to": "coridor_f2_1_point_003", "cost": 1.0 }
+            ],
+            "parent": "floor_2_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f2_1_point_003",
+            "floor": 2,
+            "x": 0.981,
+            "y": -31.896,
+            "z": -0.96,
+            "connections": [
+                { "to": "stares_point_2_3", "cost": 1.0 },
+                { "to": "coridor_f2_1_point_004", "cost": 1.0 },
+                { "to": "coridor_f2_1_point_002", "cost": 1.0 }
+            ],
+            "parent": "floor_2_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f2_1_point_004",
+            "floor": 2,
+            "x": -4.122,
+            "y": -31.901,
+            "z": -1.032,
+            "connections": [
+                { "to": "room_point_203", "cost": 1.0 },
+                { "to": "coridor_f2_1_point_003", "cost": 1.0 },
+                { "to": "coridor_f2_1_point_005", "cost": 1.0 }
+            ],
+            "parent": "floor_2_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f2_1_point_005",
+            "floor": 2,
+            "x": -14.137,
+            "y": -31.901,
+            "z": -1.032,
+            "connections": [
+                { "to": "room_point_204", "cost": 1.0 },
+                { "to": "coridor_f2_1_point_004", "cost": 1.0 },
+                { "to": "room_point_205", "cost": 1.0 }
+            ],
+            "parent": "floor_2_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f3_1_point_001",
+            "floor": 3,
+            "x": 16.147,
+            "y": -31.995,
+            "z": -0.982,
+            "connections": [
+                { "to": "room_point_301", "cost": 1.0 },
+                { "to": "room_point_306", "cost": 1.0 },
+                { "to": "coridor_f3_1_point_002", "cost": 1.0 }
+            ],
+            "parent": "floor_3_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f3_1_point_002",
+            "floor": 3,
+            "x": 5.94,
+            "y": -31.995,
+            "z": -0.982,
+            "connections": [
+                { "to": "room_point_302", "cost": 1.0 },
+                { "to": "coridor_f3_1_point_001", "cost": 1.0 },
+                { "to": "coridor_f3_1_point_003", "cost": 1.0 }
+            ],
+            "parent": "floor_3_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f3_1_point_003",
+            "floor": 3,
+            "x": 0.981,
+            "y": -31.99,
+            "z": -0.91,
+            "connections": [
+                { "to": "stares_point_3_4", "cost": 1.0 },
+                { "to": "coridor_f3_1_point_004", "cost": 1.0 },
+                { "to": "coridor_f3_1_point_002", "cost": 1.0 }
+            ],
+            "parent": "floor_3_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f3_1_point_004",
+            "floor": 3,
+            "x": -4.122,
+            "y": -31.995,
+            "z": -0.982,
+            "connections": [
+                { "to": "room_point_303", "cost": 1.0 },
+                { "to": "coridor_f3_1_point_003", "cost": 1.0 },
+                { "to": "coridor_f3_1_point_005", "cost": 1.0 }
+            ],
+            "parent": "floor_3_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "coridor_f3_1_point_005",
+            "floor": 3,
+            "x": -14.137,
+            "y": -31.995,
+            "z": -0.982,
+            "connections": [
+                { "to": "room_point_304", "cost": 1.0 },
+                { "to": "coridor_f3_1_point_004", "cost": 1.0 },
+                { "to": "room_point_305", "cost": 1.0 }
+            ],
+            "parent": "floor_3_collection",
+            "type": "corridor"
+        },
+        {
+            "id": "entry_1_point",
+            "floor": 1,
+            "x": 0.981,
+            "y": -39.18,
+            "z": -1.048,
+            "connections": [
+                { "to": "stares_point_1_2", "cost": 1.0 }
+            ],
+            "parent": "entry_1",
+            "type": "entry"
+        },
+        { "id": "room_point_201", "floor": 2, "x": 0.14, "y": -0.381, "z": -0.033, "connections": [{ "to": "coridor_f2_1_point_001", "cost": 1.0 }], "parent": "room_201", "type": "room" },
+        { "id": "room_point_202", "floor": 2, "x": -0.064, "y": -0.381, "z": -0.033, "connections": [{ "to": "coridor_f2_1_point_002", "cost": 1.0 }], "parent": "room_202", "type": "room" },
+        { "id": "room_point_203", "floor": 2, "x": -0.114, "y": -0.381, "z": -0.033, "connections": [{ "to": "coridor_f2_1_point_004", "cost": 1.0 }], "parent": "room_203", "type": "room" },
+        { "id": "room_point_204", "floor": 2, "x": -0.175, "y": -0.381, "z": -0.033, "connections": [{ "to": "coridor_f2_1_point_005", "cost": 1.0 }], "parent": "room_204", "type": "room" },
+        { "id": "room_point_205", "floor": 2, "x": -0.859, "y": 0.625, "z": -0.024, "connections": [{ "to": "coridor_f2_1_point_005", "cost": 1.0 }], "parent": "room_205", "type": "room" },
+        { "id": "room_point_206", "floor": 2, "x": 0.881, "y": 0.625, "z": -0.024, "connections": [{ "to": "coridor_f2_1_point_001", "cost": 1.0 }], "parent": "room_206", "type": "room" },
+
+        { "id": "room_point_301", "floor": 3, "x": 0.14, "y": -0.381, "z": -0.033, "connections": [{ "to": "coridor_f3_1_point_001", "cost": 1.0 }], "parent": "room_301", "type": "room" },
+        { "id": "room_point_302", "floor": 3, "x": -0.064, "y": -0.381, "z": -0.033, "connections": [{ "to": "coridor_f3_1_point_002", "cost": 1.0 }], "parent": "room_302", "type": "room" },
+        { "id": "room_point_303", "floor": 3, "x": -0.114, "y": -0.381, "z": -0.033, "connections": [{ "to": "coridor_f3_1_point_004", "cost": 1.0 }], "parent": "room_303", "type": "room" },
+        { "id": "room_point_304", "floor": 3, "x": -0.175, "y": -0.381, "z": -0.033, "connections": [{ "to": "coridor_f3_1_point_005", "cost": 1.0 }], "parent": "room_304", "type": "room" },
+        { "id": "room_point_305", "floor": 3, "x": -0.859, "y": 0.625, "z": -0.024, "connections": [{ "to": "coridor_f3_1_point_005", "cost": 1.0 }], "parent": "room_305", "type": "room" },
+        { "id": "room_point_306", "floor": 3, "x": 0.881, "y": 0.625, "z": -0.024, "connections": [{ "to": "coridor_f3_1_point_001", "cost": 1.0 }], "parent": "room_306", "type": "room" },
+
+        { "id": "stares_point_1_2", "floor": 1, "x": -0.448, "y": 0.189, "z": -0.975, "connections": [{ "to": "entry_1_point", "cost": 1.0 }, { "to": "stares_point_2_3", "cost": 1.0 }], "parent": "stares_1_2", "type": "stairs", "elevation": { "from": 1, "to": 2 } },
+        { "id": "stares_point_2_3", "floor": 2, "x": 1.76584, "y": -3.03517, "z": 4.01642, "connections": [{ "to": "stares_point_1_2", "cost": 1.0 }, { "to": "stares_point_3_4", "cost": 1.0 }, { "to": "coridor_f2_1_point_003", "cost": 1.0 }], "parent": "stares_2_3", "type": "stairs", "elevation": { "from": 2, "to": 3 } },
+        { "id": "stares_point_3_4", "floor": 3, "x": -0.448, "y": 0.189, "z": -0.975, "connections": [{ "to": "stares_point_2_3", "cost": 1.0 }, { "to": "coridor_f3_1_point_003", "cost": 1.0 }], "parent": "stares_3_4", "type": "stairs", "elevation": { "from": 3, "to": 4 } }
+    ]
+}

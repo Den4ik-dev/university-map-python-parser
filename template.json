@@ -1,0 +1,37 @@
+
+{
+	
+	"points": [
+		{
+            "id": "stares_point_2_3",
+            "floor": 2,
+            "x": 123,
+            "y": 123,
+            "z": 123,
+            "connections": ["coridor_f2_A_point_001", "stares_point_3_4"],
+            "parent": "stares_2_3",
+            "type": "stares"
+		},
+        {
+            "id": "room_point_212",
+            "floor": 2,
+            "x": 200,
+            "y": 200,
+            "z": 129,
+            "connection": ["coridor_f2_A_point_001"],
+            "parent": "room_212",
+            "type": "room"
+        },
+        {
+            "id": "coridor_f2_A_point_001",
+            "floor": 2,
+            "x": 123,
+            "y": 123,
+            "z": 123,
+            "connections": ["stares_point_2_3", "room_point_212", ...],
+            "parent": "coridor_f2_A",
+            "type": "coridor"
+        }
+        ....
+	]
+}
